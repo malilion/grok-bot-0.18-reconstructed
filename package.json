@@ -117,7 +117,7 @@
     "react": "19.2.1",
     "react-dom": "19.2.1",
     "rxjs": "8.0.0-alpha.14",
-    "tar": "7.5.21",
+    "tar": "8.0.2",
     "tree-sitter": "0.21.1",
     "tree-sitter-bash": "0.21.0",
     "undici": "5.29.0",
