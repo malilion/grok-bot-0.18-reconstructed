@@ -26,7 +26,7 @@
     "verify": "node scripts/verify.mjs"
   },
   "devDependencies": {
-    "@electron/asar": "4.2.1",
+    "@electron/asar": "4.3.4",
     "@types/js-yaml": "3.12.10",
     "@types/node": "26.2.0",
     "@types/react": "19.2.18",
@@ -37,7 +37,7 @@
     "electron": "42.1.0",
     "esbuild": "0.28.2",
     "node-addon-api": "8.5.0",
-    "node-gyp": "12.1.0",
+    "node-gyp": "12.4.0",
     "node-gyp-build": "4.8.4",
     "sirv": "3.0.2",
     "typescript": "7.0.2",
@@ -110,7 +110,7 @@
     "jsonc-parser": "3.3.1",
     "katex": "0.16.45",
     "mime-types": "3.0.1",
-    "minimatch": "10.2.6",
+    "minimatch": "11.0.12",
     "pdfjs-dist": "5.4.296",
     "piscina": "4.9.0",
     "re2js": "1.2.2",
