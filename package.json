@@ -67,7 +67,7 @@
     "@opentelemetry/semantic-conventions": "1.36.0",
     "@statsig/js-client": "^3.31.0",
     "@streamparser/json": "0.0.21",
-    "@tiptap/core": "3.14.0",
+    "@tiptap/core": "3.35.1",
     "@tiptap/extension-blockquote": "3.14.0",
     "@tiptap/extension-bold": "3.14.0",
     "@tiptap/extension-bullet-list": "3.14.0",
